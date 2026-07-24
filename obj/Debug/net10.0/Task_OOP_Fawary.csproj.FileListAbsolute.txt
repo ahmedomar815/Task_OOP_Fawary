@@ -1,0 +1,14 @@
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.AssemblyInfoInputs.cache
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.AssemblyInfo.cs
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.csproj.CoreCompileInputs.cache
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\bin\Debug\net10.0\Task_OOP_Fawary.exe
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\bin\Debug\net10.0\Task_OOP_Fawary.deps.json
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\bin\Debug\net10.0\Task_OOP_Fawary.runtimeconfig.json
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\bin\Debug\net10.0\Task_OOP_Fawary.dll
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\bin\Debug\net10.0\Task_OOP_Fawary.pdb
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.dll
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\refint\Task_OOP_Fawary.dll
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.pdb
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\Task_OOP_Fawary.genruntimeconfig.cache
+C:\Users\EXPRESS\Desktop\Task_OOP_Fawary\obj\Debug\net10.0\ref\Task_OOP_Fawary.dll
